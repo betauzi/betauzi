@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">Animated matrix rain</title>
+  <desc id="desc">Green terminal characters falling across a black screen</desc>
+  <rect width="960" height="260" fill="#020617"/>
+  <rect x="1" y="1" width="958" height="258" fill="none" stroke="#14532d"/>
+  <g font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">
+    <g fill="#22c55e">
+      <text x="55" y="-40">0 1 1 0 0 1 0 1 1 0 1 0 0 1 1 0<animate attributeName="y" values="-40;280" dur="4.2s" repeatCount="indefinite"/></text>
+      <text x="130" y="-180">A I C Y B E R 0 1 1 0 1 0 1 1 0<animate attributeName="y" values="-180;280" dur="5.4s" repeatCount="indefinite"/></text>
+      <text x="205" y="-90">1 0 0 1 1 0 1 0 0 1 1 0 1 0 1 1<animate attributeName="y" values="-90;280" dur="4.7s" repeatCount="indefinite"/></text>
+      <text x="280" y="-240">S E C U R E 0 1 1 0 1 0 0 1 1 0<animate attributeName="y" values="-240;280" dur="5.9s" repeatCount="indefinite"/></text>
+      <text x="355" y="-20">0 1 0 1 1 0 0 1 0 1 1 0 1 0 0 1<animate attributeName="y" values="-20;280" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="430" y="-150">T O S 0 1 1 0 1 0 1 1 0 0 1 0 1<animate attributeName="y" values="-150;280" dur="5.1s" repeatCount="indefinite"/></text>
+      <text x="505" y="-70">1 1 0 0 1 0 1 1 0 1 0 0 1 1 0 1<animate attributeName="y" values="-70;280" dur="4.5s" repeatCount="indefinite"/></text>
+      <text x="580" y="-210">A I 0 1 0 1 1 0 1 0 0 1 1 0 1 0<animate attributeName="y" values="-210;280" dur="5.7s" repeatCount="indefinite"/></text>
+      <text x="655" y="-50">0 1 1 0 0 1 1 0 1 0 0 1 1 0 1 0<animate attributeName="y" values="-50;280" dur="4.3s" repeatCount="indefinite"/></text>
+      <text x="730" y="-170">S H I E L D 0 1 1 0 1 0 0 1 1 0<animate attributeName="y" values="-170;280" dur="5.2s" repeatCount="indefinite"/></text>
+      <text x="805" y="-110">1 0 1 1 0 0 1 0 1 1 0 1 0 0 1 1<animate attributeName="y" values="-110;280" dur="4.9s" repeatCount="indefinite"/></text>
+      <text x="880" y="-230">R E S I L I E N T 0 1 1 0 1 0 1 0<animate attributeName="y" values="-230;280" dur="6.1s" repeatCount="indefinite"/></text>
+    </g>
+    <g fill="#bbf7d0">
+      <text x="55" y="18">0<animate attributeName="y" values="18;338" dur="4.2s" repeatCount="indefinite"/></text>
+      <text x="355" y="18">1<animate attributeName="y" values="18;338" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="655" y="18">0<animate attributeName="y" values="18;338" dur="4.3s" repeatCount="indefinite"/></text>
+    </g>
+  </g>
+  <g fill="#86efac" font-family="monospace" text-anchor="middle">
+    <text x="480" y="113" font-size="30" font-weight="700">BETAUZI // CYBERSECURITY</text>
+    <text x="480" y="145" font-size="15">defend privacy . expose risk . build useful AI</text>
+  </g>
+  <path d="M0 226H960" stroke="#14532d" stroke-width="1"/>
+  <text x="24" y="246" fill="#4ade80" font-family="monospace" font-size="12">STATUS: ONLINE</text>
+  <text x="760" y="246" fill="#4ade80" font-family="monospace" font-size="12">THREAT MODEL: ACTIVE</text>
+</svg>
