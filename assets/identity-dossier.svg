@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">Betauzi identity dossier</title>
+  <desc id="desc">A dark cybersecurity dossier displaying values, focus areas, method, and mission.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1913"/><stop offset="1" stop-color="#020605"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#2f8c5b" stop-opacity="0"/><stop offset=".18" stop-color="#8be2a7"/><stop offset=".82" stop-color="#8be2a7"/><stop offset="1" stop-color="#2f8c5b" stop-opacity="0"/></linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="#8be2a7" opacity=".14"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="270" fill="url(#bg)"/>
+  <rect width="1200" height="270" fill="url(#dots)"/>
+  <path d="M42 30H1158M42 240H1158" stroke="url(#edge)" stroke-width="1"/>
+  <path d="M42 30V54M42 216V240M1158 30V54M1158 216V240" stroke="#65d58b" stroke-width="1"/>
+  <text x="70" y="62" fill="#7ee7a6" font-family="monospace" font-size="12" letter-spacing="3">IDENTITY DOSSIER / 0xBETAUZI</text>
+  <text x="1012" y="62" fill="#7ee7a6" font-family="monospace" font-size="12" letter-spacing="2">STATUS: PRESENT</text>
+
+  <g transform="translate(70 96)" font-family="monospace">
+    <text fill="#59c981" font-size="11" letter-spacing="2">COMPASS</text>
+    <text y="27" fill="#d9f6e0" font-size="16" font-weight="700">AMANAH / DIGNITY</text>
+    <text y="51" fill="#8fbaa0" font-size="11">faith-rooted security</text>
+  </g>
+  <g transform="translate(355 96)" font-family="monospace">
+    <text fill="#59c981" font-size="11" letter-spacing="2">FOCUS</text>
+    <text y="27" fill="#d9f6e0" font-size="16" font-weight="700">CYBER / AI / CIVIC</text>
+    <text y="51" fill="#8fbaa0" font-size="11">risk made legible</text>
+  </g>
+  <g transform="translate(690 96)" font-family="monospace">
+    <text fill="#59c981" font-size="11" letter-spacing="2">METHOD</text>
+    <text y="27" fill="#d9f6e0" font-size="16" font-weight="700">RESEARCH → PROTOTYPE</text>
+    <text y="51" fill="#8fbaa0" font-size="11">signals into action</text>
+  </g>
+  <g transform="translate(70 192)" font-family="monospace">
+    <text fill="#59c981" font-size="11" letter-spacing="2">MISSION</text>
+    <text x="92" fill="#c8f1d2" font-size="12">Protect people without hiding the truth behind complexity.</text>
+  </g>
+  <g transform="translate(1090 142)" fill="none" stroke="#8be2a7" filter="url(#soft)">
+    <path d="M0-37L8-8L28-28L8 0L37 0L8 8L28 28L0 8L0 37L-8 8L-28 28L-8 0L-37 0L-8-8L-28-28L0-8Z" stroke-width="1.2">
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="30s" repeatCount="indefinite"/>
+    </path>
+    <circle r="13" stroke-width=".8"/>
+  </g>
+  <path d="M70 222H1098" stroke="#306b48" stroke-width="1" stroke-dasharray="3 7">
+    <animate attributeName="stroke-dashoffset" values="0;-80" dur="5s" repeatCount="indefinite"/>
+  </path>
+</svg>

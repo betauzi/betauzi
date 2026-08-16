@@ -11,85 +11,108 @@
   <a href="https://instagram.com/b4ngbae"><img src="https://img.shields.io/badge/INSTAGRAM-b4ngbae-07120F?style=for-the-badge&logo=instagram&logoColor=BCEFC9&labelColor=07120F&color=2F8C5B" alt="Instagram profile"></a>
 </p>
 
-```text
-┌─[ betauzi@digital-frontier ]──────────────────────────────────┐
-│  security is an amanah: protect people, preserve dignity,      │
-│  and turn complexity into a clear next step.                   │
-└───────────────────────────────────────────────────────────────┘
-```
-
-## `whoami`
-
-I build cybersecurity and AI projects for real-world harm reduction. The work sits where **privacy**, **user safety**, and **civic resilience** meet — translating risks people cannot easily see into signals they can understand and act on.
-
-```text
-focus      = [ cybersecurity, AI safety, privacy, civic technology ]
-method     = [ research → prototype → human-readable action ]
-principle  = "technology should protect dignity, not obscure risk"
-compass    = "faith-rooted ethics // public-minded security"
-```
-
----
-
-## `field_log // selected builds`
-
-| Project | The risk | The response |
-| :-- | :-- | :-- |
-| [**AquaGuardian**](https://github.com/betauzi/AquaGuardian) | Waste in rivers and drainage networks can become flood risk before responders see it. | A community reporting prototype connecting photo, location, and flood-risk signals. |
-| [**Arn-Hai ToS**](https://github.com/betauzi/ArnHai-TOS) | People accept terms and privacy policies without seeing the conditions that affect their rights. | A browser extension that surfaces policy risk, plain-language insight, and scam signals. |
-
 <p align="center">
-  <a href="https://github.com/betauzi/AquaGuardian"><img src="https://img.shields.io/badge/OPEN%20CASEFILE-AquaGuardian-07120F?style=for-the-badge&logo=leaflet&logoColor=BCEFC9&labelColor=07120F&color=2F8C5B" alt="Open AquaGuardian"></a>
-  <a href="https://github.com/betauzi/ArnHai-TOS"><img src="https://img.shields.io/badge/OPEN%20CASEFILE-Arn--Hai%20ToS-07120F?style=for-the-badge&logo=googlechrome&logoColor=BCEFC9&labelColor=07120F&color=2F8C5B" alt="Open Arn-Hai ToS"></a>
+  <img src="./assets/identity-dossier.svg" alt="Identity dossier: amanah and dignity; cybersecurity, AI and civic technology; research to prototype; protect people without obscuring risk.">
 </p>
 
----
-
-## `recognition // alhamdulillah`
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+║  SECURITY IS AN AMANAH.                                               ║
+║  PROTECT PEOPLE. PRESERVE DIGNITY. MAKE THE NEXT STEP LEGIBLE.       ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>AquaGuardian</strong><br>
-      1st Runner-Up<br>
-      UTCC AI Hackathon 2026: The STEM Innovation<br><br>
-      Scholarship: <strong>10,000 THB</strong>
+    <td width="54%" valign="top">
+      <h3>01 // ORIGIN</h3>
+      <p>I build cybersecurity and AI projects for real-world harm reduction. My work lives where privacy, user safety, and civic resilience meet.</p>
+      <p><sub>Not security for spectacle — security people can understand and use.</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <strong>Arn-Hai ToS</strong><br>
-      Champion<br>
-      Leagues of Code: AI &amp; Cyber Security Hackathon ครั้งที่ 2<br><br>
-      Winner's trophy and <strong>15,000 THB</strong> prize money
+    <td width="46%" valign="top">
+      <h3>02 // OPERATING SYSTEM</h3>
+      <pre>focus      = cyber / AI / privacy / civic tech
+method     = research → prototype → action
+principle  = complexity must not hide harm
+compass    = faith-rooted ethics</pre>
     </td>
   </tr>
 </table>
 
-```text
-01  Full scholarship  // Harbour.Space@UTCC, University of the Thai Chamber of Commerce
-    value: 6,800,000 THB
+<br>
 
-02  50% scholarship   // Leagues of Code TH AI Camp
-    value: 10,500 THB
-```
+<p align="center"><code>╾───────────────────[ SELECTED CASEFILES ]───────────────────╼</code></p>
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/betauzi/AquaGuardian">AQUAGUARDIAN</a></h3>
+      <p><code>CASEFILE / 01</code></p>
+      <p><strong>Threat:</strong> River and drainage waste can become flood risk before response teams see it.</p>
+      <p><strong>Response:</strong> A community reporting prototype connecting photo, location, and flood-risk signals.</p>
+      <a href="https://github.com/betauzi/AquaGuardian"><img src="https://img.shields.io/badge/OPEN%20CASEFILE-07120F?style=for-the-badge&logo=leaflet&logoColor=BCEFC9&labelColor=07120F&color=2F8C5B" alt="Open AquaGuardian case file"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/betauzi/ArnHai-TOS">ARN-HAI ToS</a></h3>
+      <p><code>CASEFILE / 02</code></p>
+      <p><strong>Threat:</strong> People accept terms and privacy policies without seeing conditions that affect their rights.</p>
+      <p><strong>Response:</strong> A browser extension surfacing policy risk, plain-language insight, and scam signals.</p>
+      <a href="https://github.com/betauzi/ArnHai-TOS"><img src="https://img.shields.io/badge/OPEN%20CASEFILE-07120F?style=for-the-badge&logo=googlechrome&logoColor=BCEFC9&labelColor=07120F&color=2F8C5B" alt="Open Arn-Hai ToS case file"></a>
+    </td>
+  </tr>
+</table>
 
-## `arsenal // working tools`
+<br>
 
-<p>
+<p align="center"><code>╾────────────────────[ SIGNALS RECEIVED ]────────────────────╼</code></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>AquaGuardian</strong></p>
+      <p><code>1ST RUNNER-UP</code><br>UTCC AI Hackathon 2026<br>The STEM Innovation</p>
+      <p>Scholarship / <strong>10,000 THB</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Arn-Hai ToS</strong></p>
+      <p><code>CHAMPION</code><br>Leagues of Code: AI &amp; Cyber Security Hackathon ครั้งที่ 2</p>
+      <p>Winner's trophy + <strong>15,000 THB</strong></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>DECRYPT // SCHOLARSHIP RECORD</strong></summary>
+  <br>
+
+  ```text
+  01  Full scholarship  // Harbour.Space@UTCC, University of the Thai Chamber of Commerce
+      value: 6,800,000 THB
+
+  02  50% scholarship   // Leagues of Code TH AI Camp
+      value: 10,500 THB
+  ```
+</details>
+
+<br>
+
+<p align="center"><code>╾────────────────────[ WORKING ARSENAL ]─────────────────────╼</code></p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-07120F?style=for-the-badge&logo=python&logoColor=F2D26B" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-07120F?style=for-the-badge&logo=javascript&logoColor=F2D26B" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-07120F?style=for-the-badge&logo=typescript&logoColor=78B9E8" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-07120F?style=for-the-badge&logo=react&logoColor=78D2E8" alt="React">
+  <br>
   <img src="https://img.shields.io/badge/FastAPI-07120F?style=for-the-badge&logo=fastapi&logoColor=73D9A5" alt="FastAPI">
   <img src="https://img.shields.io/badge/Docker-07120F?style=for-the-badge&logo=docker&logoColor=78B9E8" alt="Docker">
   <img src="https://img.shields.io/badge/Linux-07120F?style=for-the-badge&logo=linux&logoColor=F2D26B" alt="Linux">
   <img src="https://img.shields.io/badge/Git-07120F?style=for-the-badge&logo=git&logoColor=E87E6D" alt="Git">
 </p>
 
----
+<br>
 
-## `activity // live signal`
+<p align="center"><code>╾─────────────────────[ LIVE SIGNAL ]───────────────────────╼</code></p>
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=betauzi&theme=transparent&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&title_color=8BE2A7&text_color=BCEFC9&icon_color=55C984" height="165" alt="GitHub statistics">
