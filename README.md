@@ -90,7 +90,7 @@ compass    = faith-rooted ethics</pre>
       value: 6,800,000 THB
 
   02  50% scholarship   // Leagues of Code TH AI Camp
-      value: 10,500 THB
+      value: 10,000 THB
   ```
 </details>
 
